@@ -1,0 +1,13 @@
+.Contact{
+    background-color: antiquewhite;
+}
+.header{
+    color: aliceblue;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+
+}
+.shivan{
+    text-align: center;
+}

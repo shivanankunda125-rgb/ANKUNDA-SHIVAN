@@ -1,0 +1,19 @@
+.shivan{
+    background-color: antiquewhite;
+}
+.header{
+color: aliceblue;
+display: flex;
+justify-content: space-between;
+padding: 10px;
+background-color: antiquewhite;
+}
+.index{
+    text-align: center;
+}
+.footer{
+    text-align: center;
+}
+.vv{
+    list-style-type: none;
+}
