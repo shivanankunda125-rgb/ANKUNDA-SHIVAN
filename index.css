@@ -1,5 +1,7 @@
 .shivan{
     background-color: antiquewhite;
+    background-repeat: no-repeat;
+    background-image: url(background.jpg);
 }
 .header{
 color: aliceblue;
@@ -13,6 +15,9 @@ background-color: antiquewhite;
 }
 .footer{
     text-align: center;
+}
+.vv{
+    list-style-type: none;
 }
 .vv{
     list-style-type: none;
